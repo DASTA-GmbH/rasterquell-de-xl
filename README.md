@@ -60,6 +60,6 @@ Eigene Daten, Übungen und redaktionelle Texte stehen unter [CC BY 4.0](https://
 
 ## Zitieren
 
-DASTA GmbH (2026). *Rasterquell DE XL. Deutsche synthetische Geschäftsdokumente.* Version 1.0.0. [Hugging Face](https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl/tree/v1.0.0)
+DASTA GmbH (2026). *Rasterquell DE XL. Deutsche synthetische Geschäftsdokumente.* Version 1.0.0. [DOI 10.57967/hf/12791](https://doi.org/10.57967/hf/12791)
 
 Bitte bei Auswertungen Paket, Prüfsumme, zugelassene Dokumente und Änderungen nennen. Die Lösungen der Übungen bitte vom Suchindex trennen und aus Trainingsdaten heraushalten.
