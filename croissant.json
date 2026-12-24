@@ -1,0 +1,111 @@
+{
+  "@context": {
+    "@language": "de",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "Dataset",
+  "name": "Rasterquell DE XL",
+  "description": "100.000 synthetische deutschsprachige Geschäftsdokumente mit 26 älteren Fassungen, Bildkopien und getrennten Analysedaten für Dokumentensuche und Texterkennung.",
+  "version": "1.0.0",
+  "inLanguage": "de-DE",
+  "creator": {
+    "@type": "Organization",
+    "name": "DASTA GmbH"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": [
+    "Geschäftsdokumente",
+    "PDF",
+    "Belegsuche",
+    "Synthetische Daten"
+  ],
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "Digitalfassungen",
+      "name": "Digitalfassungen",
+      "description": "100.026 digitale PDF-Fassungen einschließlich 26 früherer Ausgaben",
+      "contentUrl": "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl/resolve/v1.0.0/Rasterquell-DE-XL.tar.zst",
+      "contentSize": "208571093 B",
+      "encodingFormat": "application/zstd",
+      "sha256": "c0deff8080604e196cd634d00bc9ead4bb12f49dcabbc69c975cdfc764f03a84"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "Bildkopien",
+      "name": "Bildkopien",
+      "description": "30 Rasterkopien auf 36 Seiten ohne digitale Textschicht",
+      "contentUrl": "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl/resolve/v1.0.0/Rasterquell-DE-Bildkopien.zip",
+      "contentSize": "13686513 B",
+      "encodingFormat": "application/zip",
+      "sha256": "afc558d14d3a3f222ae6851be28409b534549c2f6a8b888b3ddd4eeaa2bb3e24"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "Analyse",
+      "name": "Analyse",
+      "description": "Verzeichnis, Seitentexte, Zählung und Prüfwerte der Dokumentdateien",
+      "contentUrl": "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl/resolve/v1.0.0/Rasterquell-DE-Analyse.zip",
+      "contentSize": "47365702 B",
+      "encodingFormat": "application/zip",
+      "sha256": "681dce066d4611f57febfd4cc08d3f7009f029b3ac6b24c0ea6b7a2569b49535"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "Muster",
+      "name": "Muster",
+      "description": "20 einseitige Originale aus dem digitalen Bestand für die Übung",
+      "contentUrl": "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl/resolve/v1.0.0/Rasterquell-DE-Muster.zip",
+      "contentSize": "749496 B",
+      "encodingFormat": "application/zip",
+      "sha256": "1f07f93b57aac8c4d03f8ddd7749306883b18b8572eace75799772ba362bc878"
+    }
+  ],
+  "url": "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl",
+  "datePublished": "2026-12-25",
+  "citeAs": "DASTA GmbH (2026). Rasterquell DE XL. Deutsche synthetische Geschäftsdokumente. Version 1.0.0. https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl"
+}

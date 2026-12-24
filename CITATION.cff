@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Bitte die eingesetzte Datensatzversion und die verwendeten Pakete angeben."
+title: "Rasterquell DE XL. Deutsche synthetische Geschäftsdokumente"
+type: dataset
+authors:
+  - name: "DASTA GmbH"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: CC-BY-4.0
+url: "https://huggingface.co/datasets/Dasta-GmbH/rasterquell-de-xl"
+repository-code: "https://github.com/DASTA-GmbH/rasterquell-de-xl"
