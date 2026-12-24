@@ -1,0 +1,24 @@
+name: Paketprüfung
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  release:
+    name: Datensatz und Beispielauswertung
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Geprüften Quellstand und Pakete laden
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/contents/pakettest.py?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > pakettest.py
+          gh api "repos/$GITHUB_REPOSITORY/contents/SHA256SUMS?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > SHA256SUMS
+          mkdir daten
+          gh release download v1.0.0 --repo "$GITHUB_REPOSITORY" --dir daten
+          cmp SHA256SUMS daten/SHA256SUMS
+          (cd daten && sha256sum --strict -c SHA256SUMS)
+      - name: Dokumente, Beleggruppen und Auswerter testen
+        run: python3 -I -B pakettest.py daten
