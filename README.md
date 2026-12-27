@@ -25,6 +25,14 @@ Die mitgelieferte Wortsuche findet bei sieben der acht Aufgaben mit einem Belegz
 
 [Anleitung für die eigene Suche](auswerter/README.md) · [Eingabe- und Ausgabeformate](auswerter/FORMATE.md) · [Alle Dateien der Ausgabe](https://github.com/DASTA-GmbH/rasterquell-de-xl/releases/tag/v1.0.0)
 
+### 840 Euro stimmen. Stimmt auch der Beleg?
+
+Vergleichen Sie `fall-04` in `beispiele/gut.jsonl` und `beispiele/fehler.jsonl`. Die Felder `treffer` und `belege` sind identisch. Die fehlerhafte Antwort zieht jedoch die Bruttominderung von 23,80 Euro vom Nettobetrag ab. Richtig sind 20,00 Euro netto.
+
+Prüfen Sie nun die Quellenwahl mit zwei eigenen Testbelegen außerhalb der zehn Aufgaben. Rechnung R-17 nennt 840 Euro, die Zahlungserinnerung zu R-17 ebenfalls. Geben Sie beide Texte vor und fragen Sie „Welcher Betrag ist laut Zahlungserinnerung zu R-17 offen?“ Wiederholen Sie die Frage mit dem kürzeren Wort „Erinnerung“.
+
+Halten Sie jeweils Betrag und Quelle vor und nach der automatischen Nachbearbeitung fest. Wechselt erst dort der Verweis von der Erinnerung zur Rechnung, haben Sie den Fehler trotz richtiger Zahl gefunden. Ändern Sie nach einer Teilzahlung von 240 Euro nur den offenen Betrag der Erinnerung. Jetzt müssen beide Antworten 600 Euro nennen und weiterhin die Erinnerung belegen. Das [Beispiel zur Nachbearbeitung](https://www.dasta-gmbh.de/wissen/ki-nachbearbeitung/) zeigt, warum eine Regel die Kurzform übersehen kann.
+
 ## Die sechs Pakete
 
 | Download | Verwendung |
